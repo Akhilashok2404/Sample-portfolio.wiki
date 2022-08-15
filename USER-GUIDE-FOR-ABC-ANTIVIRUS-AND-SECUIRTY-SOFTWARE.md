@@ -1,8 +1,12 @@
+![Official logo of the ABC software Sol](https://github.com/Akhilashok2404/Sample-portfolio/blob/main/Logo.PNG)
+
 # ABC ANTIVIRUS AND SECURITY SOFTWARE
 
 ## User's Guide
 
 ### Publication date 15/08/2022
+
+### Copyright© 2022 ABC ANTIVIRUS AND SECURITY SOFTWARE
 
 Dear User,
 
@@ -10,6 +14,12 @@ Dear User,
 Thank you for choosing our product. We hope that this document will help you in your work and will provide answers
 regarding this software product. 
 
-### Copyright© 2022 ABC ANTIVIRUS AND SECURITY SOFTWARE
+### Legal Notice
 
+All rights reserved. No part of this book may be reproduced or transmitted in any form or by any means, electronic
+or mechanical, including photocopying, recording, or by any information storage and retrieval system, without written
+permission from an authorized representative of ABC Software.
 
+## Table of content
+  [About This Guide](My-topic-title) 
+1.Installation . .
