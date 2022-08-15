@@ -23,7 +23,7 @@ permission from an authorized representative of ABC Software.
 ## Table of content
   [About This Guide](My-topic-title) 
 
-1.[System requirements](My-topic-title) 
+1.[System requirements](https://github.com/Akhilashok2404/Sample-portfolio/wiki/System-requirements) 
 
 2.[Installation](My-topic-title) 
 
