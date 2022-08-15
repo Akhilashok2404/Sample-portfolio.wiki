@@ -29,4 +29,6 @@ permission from an authorized representative of ABC Software.
 
 3.[Getting started](My-topic-title) 
 
-4.[Scanning with Bitdefender](My-topic-title) 
+4.[Scanning with ABC ANTIVIRUS](My-topic-title) 
+
+5.[Removal of software](My-topic-title) 
