@@ -4,8 +4,12 @@
 
 ### Publication date 15/08/2022
 
+Dear User,
 
 
-Copyright© 2022 ABC ANTIVIRUS AND SECURITY SOFTWARE
+Thank you for choosing our product. We hope that this document will help you in your work and will provide answers
+regarding this software product. 
+
+### Copyright© 2022 ABC ANTIVIRUS AND SECURITY SOFTWARE
 
 
