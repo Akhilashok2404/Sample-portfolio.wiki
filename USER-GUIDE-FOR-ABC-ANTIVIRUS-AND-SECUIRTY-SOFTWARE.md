@@ -29,6 +29,6 @@ permission from an authorized representative of ABC Software.
 
 3.[Getting started](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Getting-started#getting-started) 
 
-4.[Scanning with ABC ANTIVIRUS](My-topic-title) 
+4.[Scanning with ABC ANTIVIRUS](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Scanning-with-ABC-ANTIVIRUS#scanning-with-abc-antivirus-and-security) 
 
 5.[Removal of software](My-topic-title) 
