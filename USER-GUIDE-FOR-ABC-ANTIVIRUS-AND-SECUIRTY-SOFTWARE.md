@@ -27,7 +27,7 @@ permission from an authorized representative of ABC Software.
 
 2.[Installation](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Installation#installation) 
 
-3.[Getting started](My-topic-title) 
+3.[Getting started](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Getting-started#getting-started) 
 
 4.[Scanning with ABC ANTIVIRUS](My-topic-title) 
 
