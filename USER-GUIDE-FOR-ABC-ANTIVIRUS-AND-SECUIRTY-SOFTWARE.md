@@ -1,4 +1,4 @@
-![Official logo of the ABC software Sol](https://github.com/Akhilashok2404/Sample-portfolio/blob/main/Logo.PNG)
+### ![Official logo of the ABC software Sol](https://github.com/Akhilashok2404/Sample-portfolio/blob/main/Logo.PNG)
 
 # ABC ANTIVIRUS AND SECURITY SOFTWARE
 
@@ -22,4 +22,11 @@ permission from an authorized representative of ABC Software.
 
 ## Table of content
   [About This Guide](My-topic-title) 
-1.Installation . .
+
+1.[System requirements](My-topic-title) 
+
+2.[Installation](My-topic-title) 
+
+3.[Getting started](My-topic-title) 
+
+4.[Scanning with Bitdefender](My-topic-title) 
