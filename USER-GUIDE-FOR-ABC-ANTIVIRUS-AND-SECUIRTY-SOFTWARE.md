@@ -31,4 +31,4 @@ permission from an authorized representative of ABC Software.
 
 4.[Scanning with ABC ANTIVIRUS](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Scanning-with-ABC-ANTIVIRUS#scanning-with-abc-antivirus-and-security) 
 
-5.[Removal of software](My-topic-title) 
+5.[Removal of software](https://github.com/Akhilashok2404/Sample-portfolio/wiki/Removal-of-software#removal-of-software) 
