@@ -21,7 +21,7 @@ or mechanical, including photocopying, recording, or by any information storage 
 permission from an authorized representative of ABC Software.
 
 ## Table of content
-  [About This Guide](My-topic-title) 
+  [About This Guide](https://github.com/Akhilashok2404/Sample-portfolio/wiki/About-This-Guide#about-this-guide) 
 
 1.[System requirements](https://github.com/Akhilashok2404/Sample-portfolio/wiki/System-requirements) 
 
