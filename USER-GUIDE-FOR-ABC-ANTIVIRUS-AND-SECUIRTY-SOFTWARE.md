@@ -1,4 +1,4 @@
-![Logo](https://github.com/Akhilashok2404/Sample-portfolio/commit/81849b8d3c43f8a493a00b0f5e6c8ef292d8c6ce)### ![Official logo of the ABC software Sol](https://github.com/Akhilashok2404/Sample-portfolio/blob/main/Logo.PNG)
+![Official logo of the ABC software Sol](https://github.com/Akhilashok2404/Sample-portfolio/blob/main/Logo.PNG)
 
 # ABC ANTIVIRUS AND SECURITY SOFTWARE
 
